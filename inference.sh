@@ -1,4 +1,4 @@
-PROJECT_NAME='Progress-RAG'
+PROJECT_NAME='TAP-RAG'
 dataset='hotpot'
 DATA_DIR='./dataset/hotpotqa'
 BASE_MODEL="Qwen/Qwen2.5-7B-Instruct-ORM"
